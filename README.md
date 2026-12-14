@@ -2,6 +2,8 @@
 
 > I gave an AI real autonomy and let it run my social life. It decides who deserves a reply today, who gets left on read, and who it reaches out to first. Without me touching my phone.
 
+![Architecture](assets/image.png)
+
 
 
 Ghost is an autonomous WhatsApp agent that texts as me. Not a bot that replies when asked - an agent that decides for itself who to contact, when, what to say, and when to stay silent. I don't touch my phone. Ghost handles it.
@@ -30,7 +32,6 @@ Two layers, strictly separated:
 
 **Heartbeat** - Ghost, one invocation per flagged contact. Scratchpad reasoning, optional SQL or RAG retrieval (his choice), then a decision: reach out, reply to a deferred message, stay silent, update his state, revise an intention, or do nothing.
 
-![Architecture](assets/image.png)
 
 Active chat flow:
 
