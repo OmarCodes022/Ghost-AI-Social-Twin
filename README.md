@@ -4,6 +4,10 @@
 
 ![Architecture](assets/image.png)
 
+![One pulse cycle](assets/decision-trace.png)
+
+<sub>One real pulse cycle: Ghost's own scoring, guardrail and condition code, run on made-up contacts.</sub>
+
 
 
 Ghost is an autonomous WhatsApp agent that texts as me. Not a bot that replies when asked - an agent that decides for itself who to contact, when, what to say, and when to stay silent. I don't touch my phone. Ghost handles it.
